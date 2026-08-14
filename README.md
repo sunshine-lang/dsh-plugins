@@ -12,7 +12,7 @@
 | [dsh-pdf](https://github.com/sunshine-lang/dsh-pdf) | PDF 工具箱：提取文本、元数据与页码范围，基于 pdfjs-dist（本地解析，无需 API key） | `dsh plugin --profile web add "github:sunshine-lang/dsh-pdf"` |
 | [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template) | 新插件脚手架：bundle 格式、工具 DSL、配置、测试，一条命令生成 | `git clone https://github.com/sunshine-lang/dsh-plugin-template` |
 
-所有插件都打上了 [`dsh-plugin`](https://github.com/topics/dsh-plugin) 话题；发布到 npm 后也可直接安装：
+所有插件都打上了 [`dsh-plugin`](https://github.com/topics/dsh-plugin) 话题，也已发布到 npm，可直接安装：
 
 ```sh
 dsh plugin --profile web add dsh-weather

@@ -12,7 +12,7 @@ A unified portal to the [DeepSeek Harness](https://github.com/deepseek-ai/deepse
 | [dsh-pdf](https://github.com/sunshine-lang/dsh-pdf) | PDF toolbox: extract text, metadata, and page ranges via pdfjs-dist (local parsing, no API key) | `dsh plugin --profile web add "github:sunshine-lang/dsh-pdf"` |
 | [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template) | Scaffold new plugins: bundle format, tool DSL, config, tests, and a one-command generator | `git clone https://github.com/sunshine-lang/dsh-plugin-template` |
 
-All plugins are tagged [`dsh-plugin`](https://github.com/topics/dsh-plugin) and can also be installed from npm once published:
+All plugins are tagged [`dsh-plugin`](https://github.com/topics/dsh-plugin) and are published on npm, installable directly:
 
 ```sh
 dsh plugin --profile web add dsh-weather
