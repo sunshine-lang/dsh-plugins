@@ -1,35 +1,35 @@
-# DeepSeek Harness Plugins
+# DeepSeek Harness 插件总入口
 
-[English](README.md) | [中文](README.zh-CN.md)
+[English](README.en.md) | 中文
 
-A unified portal to the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins made by [sunshine-lang](https://github.com/sunshine-lang). Everything is a plugin — install any of these with one command.
+这是 [sunshine-lang](https://github.com/sunshine-lang) 开发的 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）插件统一入口。一切皆插件——下面的插件都可以一条命令安装。
 
-## Plugins
+## 插件列表
 
-| Plugin | What it does | Install |
+| 插件 | 功能 | 安装 |
 | --- | --- | --- |
-| [dsh-weather](https://github.com/sunshine-lang/dsh-weather) | Current conditions and multi-day forecasts for any city, powered by Open-Meteo (free, no API key) | `dsh plugin --profile web add "github:sunshine-lang/dsh-weather"` |
-| [dsh-pdf](https://github.com/sunshine-lang/dsh-pdf) | PDF toolbox: extract text, metadata, and page ranges via pdfjs-dist (local parsing, no API key) | `dsh plugin --profile web add "github:sunshine-lang/dsh-pdf"` |
-| [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template) | Scaffold new plugins: bundle format, tool DSL, config, tests, and a one-command generator | `git clone https://github.com/sunshine-lang/dsh-plugin-template` |
+| [dsh-weather](https://github.com/sunshine-lang/dsh-weather) | 任意城市实时天气与多日预报，数据来自 Open-Meteo（免费，无需 API key） | `dsh plugin --profile web add "github:sunshine-lang/dsh-weather"` |
+| [dsh-pdf](https://github.com/sunshine-lang/dsh-pdf) | PDF 工具箱：提取文本、元数据与页码范围，基于 pdfjs-dist（本地解析，无需 API key） | `dsh plugin --profile web add "github:sunshine-lang/dsh-pdf"` |
+| [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template) | 新插件脚手架：bundle 格式、工具 DSL、配置、测试，一条命令生成 | `git clone https://github.com/sunshine-lang/dsh-plugin-template` |
 
-All plugins are tagged [`dsh-plugin`](https://github.com/topics/dsh-plugin) and can also be installed from npm once published:
+所有插件都打上了 [`dsh-plugin`](https://github.com/topics/dsh-plugin) 话题；发布到 npm 后也可直接安装：
 
 ```sh
 dsh plugin --profile web add dsh-weather
 dsh plugin --profile web add dsh-pdf
 ```
 
-## Ecosystem status
+## 生态状态
 
-- [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) PRs: [dsh-weather #49](https://github.com/0xsline/awesome-deepseek-harness/pull/49), [dsh-pdf #52](https://github.com/0xsline/awesome-deepseek-harness/pull/52) — pending maintainer review.
+- [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) 收录 PR：[dsh-weather #49](https://github.com/0xsline/awesome-deepseek-harness/pull/49)、[dsh-pdf #52](https://github.com/0xsline/awesome-deepseek-harness/pull/52) —— 等待维护者合并。
 
-## Make your own
+## 自己做一个
 
-Every plugin here was scaffolded from [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template):
+这里每个插件都由 [dsh-plugin-template](https://github.com/sunshine-lang/dsh-plugin-template) 脚手架生成：
 
 ```sh
 git clone https://github.com/sunshine-lang/dsh-plugin-template
 node scripts/scaffold.mjs dsh-myplugin --description "what it does" --git
 ```
 
-See the template's [README](https://github.com/sunshine-lang/dsh-plugin-template) for the full publishing checklist (bundle manifest, `lib/` committed, `dsh-plugin` topic, awesome list PR).
+完整的发布清单（bundle 清单、提交 `lib/`、`dsh-plugin` 话题、awesome 列表 PR）见模板的 [README](https://github.com/sunshine-lang/dsh-plugin-template)。
